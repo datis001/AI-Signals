@@ -1,0 +1,42 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [
+    "db",
+    "server",
+    "user"
+  ],
+  "dev_command": "pnpm run dev",
+  "env_vars": {
+    "DATABASE_URL": "mysql://2y3KcTVhRqMZUNi.root:s0Z1MmR8tjyPkHgQ6Z11@gateway05.us-east-1.prod.aws.tidbcloud.com:4000/nxthweDB4PSCaPEaCvhAiy?ssl={\"rejectUnauthorized\":true}"
+  },
+  "experiments": [
+    "no_db_push"
+  ],
+  "git_remote": {
+    "repo_url": "https://7f0548f6b28a1758d9bf7be630d36cb4.artifacts.cloudflare.net/git/prod/nxthweDB4PSCaPEaCvhAiy.git",
+    "expiration": "2026-07-19T07:08:37.185Z",
+    "token": "art_v1_2e64e820686aed0f9ee9b8e916b512fb39514ecb?expires=1784444917",
+    "backend": "GIT_BACKEND_ARTIFACTS"
+  },
+  "name": "ai-signals",
+  "path": "/home/ubuntu/ai-signals",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "TY9m7nafexAk5sFnzHWmFt",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "ZRMcRDYBkoR7cU6zEVeEWH",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "David Atis",
+    "OWNER_OPEN_ID": "A6DsgTzFfnE8vCQiHnjzQ9",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "f9e019d8-efac-4aa0-b976-3745e67b04bb",
+    "VITE_APP_ID": "nxthweDB4PSCaPEaCvhAiy",
+    "VITE_APP_LOGO": "https://files.manuscdn.com/user_upload_by_module/web_dev_logo/310519663741100450/jIpYWGszVwwDlTZM.png",
+    "VITE_APP_TITLE": "AI Signals - HFX Trading Bot",
+    "VITE_FRONTEND_FORGE_API_KEY": "VMtkRaJPKRTmMQJ3en6hsk",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-db-user",
+  "test_command": "pnpm test"
+}
